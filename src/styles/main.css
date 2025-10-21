@@ -1,0 +1,51 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+@import "tailwindcss";
+
+@plugin "daisyui";
+@plugin "daisyui/theme" {
+  name: "urban";
+  default: true;
+  prefersdark: true;
+  color-scheme: dark;
+
+  /* Base colors */
+  --color-base-100: oklch(12% 0.02 240);
+  --color-base-200: oklch(18% 0.03 240);
+  --color-base-300: oklch(24% 0.04 240);
+  --color-base-content: oklch(98% 0.05 240);
+
+  /* Primary / Accent colors */
+  --color-primary: oklch(65% 0.4 200);
+  --color-primary-content: oklch(98% 0.01 200);
+
+  --color-secondary: oklch(60% 0.35 220);
+  --color-secondary-content: oklch(98% 0.01 220);
+
+  --color-accent: oklch(55% 0.2 180);
+  --color-accent-content: oklch(98% 0.01 180);
+
+  /* Neutral / Background */
+  --color-neutral: oklch(15% 0.05 240);
+  --color-neutral-content: oklch(98% 0.01 240);
+
+  /* Border radius */
+  --radius-selector: 1rem;
+  --radius-field: 0.5rem;
+  --radius-box: 0.75rem;
+
+  /* Base sizes */
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+
+  /* Border size */
+  --border: 1px;
+
+  /* Effects */
+  --depth: 1;
+  --noise: 0.08;
+}
+
+* {
+  font-family: "Poppins", sans-serif;
+}

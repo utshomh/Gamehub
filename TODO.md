@@ -10,7 +10,7 @@
 
     - 🕐 : In-Progress
     - ✅ : Done
-    - 🚀 : Upcoming/Due
+    - 🚀 : Upcoming / Due
 
 ---
 
@@ -19,7 +19,7 @@
 ### Setup & Configuration
 
 - ✅ Initialize project
-- 🚀 Add Tailwind CSS & DaisyUI
+- ✅ Add Tailwind CSS & DaisyUI
 - 🚀 Setup Firebase Authentication
 - 🚀 Secure Firebase config with .env
 - 🚀 Install and configure React Router
