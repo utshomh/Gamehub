@@ -30,7 +30,7 @@ It aims to create a vibrant platform for gamers and creators alike — combining
 
 - 🧭 Navigation: Shared layout, adaptive navbar, dynamic titles.
 
-- ⚙️ Extras: Custom 404, additional themed page, smooth animations (Framer Motion / GSAP / React Spring).
+- ⚙️ Extras: Custom 404, additional themed page, smooth animations (feat. Framer Motion).
 
 - 📱 Responsive: Seamlessly adapts to mobile, tablet, and desktop.
 
@@ -41,10 +41,12 @@ It aims to create a vibrant platform for gamers and creators alike — combining
 | Package | Purpose |
 |----------|----------|
 | **react** | Core frontend library for building UI components. |
-| **react-router-dom** | Enables SPA routing and protected routes. |
+| **react-dom** | Renders React components to the DOM. |
+| **react-router** | Enables SPA routing and navigation. |
 | **firebase** | Handles authentication, hosting, and database operations. |
 | **tailwindcss** | Utility-first CSS framework for rapid UI design. |
 | **daisyui** | Tailwind component library for prebuilt UI elements. |
-| **framer-motion / gsap / react-spring** | Animation libraries for transitions and effects. |
+| **framer-motion** | Animation library for smooth transitions and effects. |
+| **react-icons** | Provides a wide range of ready-to-use SVG icons. |
 
 ---

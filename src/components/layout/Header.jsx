@@ -7,7 +7,6 @@ import UserActions from "./UserActions";
 const NAV_ITEMS = [
   { path: "/", label: "Home" },
   { path: "/about", label: "About" },
-  { path: "/contribute", label: "Contribute" },
 ];
 
 const Header = () => {

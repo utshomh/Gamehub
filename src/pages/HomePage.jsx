@@ -1,18 +1,31 @@
+// eslint-disable-next-line no-unused-vars
+import { motion } from "framer-motion";
+import RouteTitle from "../components/router/RouteTitle";
+
 const HomePage = () => {
   return (
-    <main className="bg-base-100 flex flex-col justify-center items-center">
-      <h1 className="text-5xl sm:text-6xl md:text-7xl font-bold text-center text-primary mb-6">
-        Welcome to Gamehub
-      </h1>
-      <p className="text-center text-base-content max-w-xl">
-        Explore your favorite games, track your library, and dive into a curated
-        gaming world. Sign in to start your adventure!
-      </p>
-      <div className="mt-8 flex gap-4">
-        <button className="btn btn-primary btn-lg">Get Started</button>
-        <button className="btn btn-secondary btn-lg">Learn More</button>
-      </div>
-    </main>
+    <>
+      <RouteTitle title="Home" />
+
+      <motion.main
+        className="flex flex-col justify-center items-center"
+        initial={{ opacity: 0, y: 25 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.5 }}
+      >
+        <h1 className="text-5xl sm:text-6xl md:text-7xl font-bold text-center text-primary mb-6">
+          Welcome to Gamehub
+        </h1>
+        <p className="text-center text-base-content max-w-xl">
+          Explore your favorite games, track your library, and dive into a
+          curated gaming world. Sign in to start your adventure!
+        </p>
+        <div className="mt-8 flex gap-4">
+          <button className="btn btn-primary btn-lg">Get Started</button>
+          <button className="btn btn-secondary btn-lg">Learn More</button>
+        </div>
+      </motion.main>
+    </>
   );
 };
 

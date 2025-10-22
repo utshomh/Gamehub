@@ -67,15 +67,15 @@
   - 🚀 Update Firebase profile on submit
 - ✅ 404 Page
   - ✅ Custom design with navigation back to home
-- 🚀 Additional Route
-  - 🚀 Create one theme-related route (e.g., Developers / About)
+- ✅ Additional Route
+  - ✅ Create one theme-related route (About)
 
 ### Features & Functionality
 
 - 🚀 Protect routes using Private Route component
 - 🚀 Fetch and display JSON game data
 - 🚀 Sort by rating for Popular Games section
-- 🚀 Add dynamic tab titles per page
-- 🚀 Add animation (Framer Motion / GSAP / React Spring)
+- ✅ Add dynamic tab titles per page
+- ✅ Add animation using Framer Motion
 
 ---

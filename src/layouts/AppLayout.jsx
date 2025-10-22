@@ -5,7 +5,7 @@ import Wrapper from "../components/layout/Wrapper";
 
 const AppLayout = () => {
   return (
-    <div className="w-full min-h-screen flex flex-col gap-4 justify-between bg-base-100">
+    <div className="w-full min-h-screen flex flex-col gap-4 justify-between bg-base-100 text-base-content">
       <Header />
       <Wrapper as="main">
         <Outlet />
