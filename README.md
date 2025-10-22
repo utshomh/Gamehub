@@ -7,7 +7,7 @@
 
 ## 🌐 Live Site  
 
-🔗 [View Gamehub Live](upcoming...)
+🔗 [View Gamehub Live](https://gamehub-by-utsho.web.app/)
 
 ---
 

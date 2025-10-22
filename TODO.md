@@ -26,15 +26,15 @@
 - ✅ Prepare JSON data file for games
 - 🕐 Setup GitHub repo and make 10+ meaningful commits
 - ✅ Write README.md (purpose, live URL, features, npm packages)
-- 🚀 Host on Firebase
+- ✅ Host on Firebase
 
 ### UI & Layout
 
-- 🚀 Create main layout (Header, Footer, Outlet)
-- 🚀 Navbar: logo, links, login/register or profile pic
-- 🚀 Footer design
-- 🚀 Implement unique urban-themed UI
-  - 🚀 Make the app responsive (mobile / tablet / desktop)
+- 🕐 Create main layout (Header, Footer, Outlet)
+- 🕐 Navbar: logo, links, login/register or profile pic
+- 🕐 Footer design
+- 🕐 Implement unique urban-themed UI
+  - 🕐 Make the app responsive (mobile / tablet / desktop)
 
 ### Pages
 
