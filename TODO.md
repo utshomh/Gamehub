@@ -22,7 +22,7 @@
 - ✅ Add Tailwind CSS & DaisyUI
 - ✅ Setup Firebase Authentication
 - ✅ Secure Firebase config with .env
-- 🚀 Install and configure React Router
+- ✅ Install and configure React Router
 - ✅ Prepare JSON data file for games
 - 🕐 Setup GitHub repo and make 10+ meaningful commits
 - ✅ Write README.md (purpose, live URL, features, npm packages)
@@ -30,7 +30,7 @@
 
 ### UI & Layout
 
-- 🕐 Create main layout (Header, Footer, Outlet)
+- ✅ Create main layout (Header, Footer, Outlet)
 - 🕐 Navbar: logo, links, login/register or profile pic
 - 🕐 Footer design
 - 🕐 Implement unique urban-themed UI
