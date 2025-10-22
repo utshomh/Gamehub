@@ -1,0 +1,58 @@
+import { Link } from "react-router";
+import { useAuth } from "../../contexts/AuthContext";
+import Loading from "../shared/Loading";
+
+const UserActions = () => {
+  const { user, isLoading } = useAuth();
+
+  const handleLogout = () => {};
+
+  if (isLoading) return <Loading />;
+
+  if (user) {
+    return (
+      <div className="dropdown dropdown-end">
+        <div
+          tabIndex={0}
+          role="button"
+          className="w-12 h-12 bg-base-300 border-2 border-base-200 hover:border-accent rounded-full cursor-pointer transition-colors duration-300"
+        >
+          <img
+            src={user.photoURL}
+            alt="User Avatar"
+            className="w-full h-full object-cover rounded-full"
+          />
+        </div>
+
+        <ul
+          tabIndex={0}
+          className="mt-3 p-4 shadow menu menu-sm dropdown-content bg-base-200 rounded-box w-fit min-w-52 space-y-2"
+        >
+          <li>
+            <Link to="/profile" className="btn btn-outline btn-secondary">
+              Profile
+            </Link>
+          </li>
+          <li>
+            <button onClick={handleLogout} className="btn btn-secondary w-full">
+              Logout
+            </button>
+          </li>
+        </ul>
+      </div>
+    );
+  }
+
+  return (
+    <div className="flex gap-4">
+      <Link to="/login" className="btn btn-outline btn-primary">
+        Login
+      </Link>
+      <Link to="/register" className="btn btn-primary">
+        Register
+      </Link>
+    </div>
+  );
+};
+
+export default UserActions;

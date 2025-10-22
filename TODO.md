@@ -31,9 +31,9 @@
 ### UI & Layout
 
 - ✅ Create main layout (Header, Footer, Outlet)
-- 🕐 Navbar: logo, links, login/register or profile pic
-- 🕐 Footer design
-- 🕐 Implement unique urban-themed UI
+- ✅ Navbar: logo, links, login/register or profile pic
+- ✅ Footer design
+- ✅ Implement unique urban-themed UI
   - 🕐 Make the app responsive (mobile / tablet / desktop)
 
 ### Pages
