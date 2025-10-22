@@ -65,8 +65,8 @@
 - 🚀 Update Info Page
   - 🚀 Form with Name & Photo URL
   - 🚀 Update Firebase profile on submit
-- 🚀 404 Page
-  - 🚀 Custom design with navigation back to home
+- ✅ 404 Page
+  - ✅ Custom design with navigation back to home
 - 🚀 Additional Route
   - 🚀 Create one theme-related route (e.g., Developers / About)
 
