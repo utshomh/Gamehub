@@ -9,12 +9,14 @@ import {
   loginWithProvider,
   GoogleProvider,
 } from "../services/firebase";
-import useToggle from "../hooks/useToggle";
 import { useAuth } from "../providers/AuthProvider";
+import { useToast } from "../providers/ToastProvider";
+import useToggle from "../hooks/useToggle";
 import RouteTitle from "../components/router/RouteTitle";
 
 const LoginPage = () => {
   const { setUser } = useAuth();
+  const { showToast } = useToast();
   const { value: showPassword, toggle: toggleShowPassword } = useToggle();
   const {
     register: registerFormField,
@@ -30,9 +32,9 @@ const LoginPage = () => {
     if (success) {
       setUser(user);
       resetForm();
-      console.log(message);
+      showToast(message);
     } else {
-      console.error(message);
+      showToast(message, "error");
     }
   };
 

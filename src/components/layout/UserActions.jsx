@@ -1,19 +1,21 @@
 import { Link } from "react-router";
 import { logoutUser } from "../../services/firebase";
 import { useAuth } from "../../providers/AuthProvider";
+import { useToast } from "../../providers/ToastProvider";
 import Loading from "../shared/Loading";
 
 const UserActions = ({ closeMenu }) => {
   const { user, authIsReady, clearUser } = useAuth();
+  const { showToast } = useToast();
 
   const handleLogout = async () => {
     const { success, message } = await logoutUser();
     closeMenu();
     if (success) {
       clearUser();
-      console.log(message);
+      showToast(message, "info");
     } else {
-      console.error(message);
+      showToast(message, "error");
     }
   };
 

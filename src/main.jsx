@@ -4,11 +4,14 @@ import { createRoot } from "react-dom/client";
 import "./styles/main.css";
 import AuthProvider from "./providers/AuthProvider";
 import AppRouter from "./router/AppRouter";
+import ToastProvider from "./providers/ToastProvider";
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
-    <AuthProvider>
-      <AppRouter />
-    </AuthProvider>
+    <ToastProvider>
+      <AuthProvider>
+        <AppRouter />
+      </AuthProvider>
+    </ToastProvider>
   </StrictMode>
 );

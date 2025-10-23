@@ -29,6 +29,19 @@
   --color-neutral: oklch(17% 0.05 250);
   --color-neutral-content: oklch(96% 0.02 250);
 
+  /* Status */
+  --color-success: oklch(60% 0.25 150);
+  --color-success-content: oklch(98% 0.02 150);
+
+  --color-warning: oklch(75% 0.26 80);
+  --color-warning-content: oklch(15% 0.02 80);
+
+  --color-error: oklch(55% 0.28 25);
+  --color-error-content: oklch(98% 0.01 25);
+
+  --color-info: oklch(70% 0.24 220);
+  --color-info-content: oklch(10% 0.02 220);
+
   /* Border radius */
   --radius-selector: 1rem;
   --radius-field: 0.5rem;

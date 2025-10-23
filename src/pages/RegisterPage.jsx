@@ -10,11 +10,13 @@ import {
   GoogleProvider,
 } from "../services/firebase";
 import { useAuth } from "../providers/AuthProvider";
+import { useToast } from "../providers/ToastProvider";
 import useToggle from "../hooks/useToggle";
 import RouteTitle from "../components/router/RouteTitle";
 
 const RegisterPage = () => {
   const { setUser } = useAuth();
+  const { showToast } = useToast();
   const { value: showPassword, toggle: toggleShowPassword } = useToggle();
   const {
     register: registerFormField,
@@ -27,9 +29,9 @@ const RegisterPage = () => {
     if (success) {
       setUser(user);
       resetForm();
-      console.log(message);
+      showToast(message);
     } else {
-      console.error(message);
+      showToast(message, "error");
     }
   };
 
