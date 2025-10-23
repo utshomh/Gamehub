@@ -9,7 +9,7 @@ import {
   loginWithProvider,
   GoogleProvider,
 } from "../services/firebase";
-import { useAuth } from "../contexts/AuthContext";
+import { useAuth } from "../providers/AuthProvider";
 import useToggle from "../hooks/useToggle";
 import RouteTitle from "../components/router/RouteTitle";
 

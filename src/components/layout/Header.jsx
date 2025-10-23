@@ -10,7 +10,13 @@ const NAV_ITEMS = [
 ];
 
 const Header = () => {
-  const { value: menuIsOpen, toggle: toggleMenu, set: setMenu } = useToggle();
+  const {
+    value: menuIsOpen,
+    toggle: toggleMenu,
+    set: setMenuIsOpen,
+  } = useToggle();
+
+  const closeMenu = () => setMenuIsOpen(false);
 
   return (
     <Wrapper
@@ -50,7 +56,7 @@ const Header = () => {
             </NavLink>
           ))}
         </nav>
-        <UserActions />
+        <UserActions closeMenu={closeMenu} />
       </div>
 
       {/* Mobile Menu Button */}
@@ -68,7 +74,7 @@ const Header = () => {
             <NavLink
               key={path}
               to={path}
-              onClick={() => setMenu(false)}
+              onClick={closeMenu}
               className={({ isActive }) =>
                 `text-lg ${
                   isActive ? "text-accent font-semibold" : "text-base-content"
@@ -79,7 +85,7 @@ const Header = () => {
             </NavLink>
           ))}
 
-          <UserActions />
+          <UserActions closeMenu={closeMenu} />
         </div>
       )}
     </Wrapper>

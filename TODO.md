@@ -24,7 +24,7 @@
 - ✅ Secure Firebase config with .env
 - ✅ Install and configure React Router
 - ✅ Prepare JSON data file for games
-- 🕐 Setup GitHub repo and make 10+ meaningful commits
+- ✅ Setup GitHub repo and make 10+ meaningful commits
 - ✅ Write README.md (purpose, live URL, features, npm packages)
 - ✅ Host on Firebase
 

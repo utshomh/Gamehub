@@ -10,7 +10,7 @@ import {
   GoogleProvider,
 } from "../services/firebase";
 import useToggle from "../hooks/useToggle";
-import { useAuth } from "../contexts/AuthContext";
+import { useAuth } from "../providers/AuthProvider";
 import RouteTitle from "../components/router/RouteTitle";
 
 const LoginPage = () => {

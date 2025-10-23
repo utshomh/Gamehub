@@ -2,7 +2,7 @@ import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 
 import "./styles/main.css";
-import AuthProvider from "./contexts/AuthContext";
+import AuthProvider from "./providers/AuthProvider";
 import AppRouter from "./router/AppRouter";
 
 createRoot(document.getElementById("root")).render(

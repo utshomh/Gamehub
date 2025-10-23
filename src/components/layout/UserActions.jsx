@@ -1,14 +1,20 @@
 import { Link } from "react-router";
 import { logoutUser } from "../../services/firebase";
-import { useAuth } from "../../contexts/AuthContext";
+import { useAuth } from "../../providers/AuthProvider";
 import Loading from "../shared/Loading";
 
-const UserActions = () => {
+const UserActions = ({ closeMenu }) => {
   const { user, authIsReady, clearUser } = useAuth();
 
   const handleLogout = async () => {
-    await logoutUser();
-    clearUser();
+    const { success, message } = await logoutUser();
+    closeMenu();
+    if (success) {
+      clearUser();
+      console.log(message);
+    } else {
+      console.error(message);
+    }
   };
 
   if (!authIsReady) return <Loading />;
@@ -33,7 +39,11 @@ const UserActions = () => {
           className="mt-3 p-4 shadow menu menu-sm dropdown-content bg-base-200 rounded-box w-fit min-w-52 space-y-2"
         >
           <li>
-            <Link to="/profile" className="btn btn-outline btn-secondary">
+            <Link
+              onClick={closeMenu}
+              to="/profile"
+              className="btn btn-outline btn-secondary"
+            >
               Profile
             </Link>
           </li>
@@ -49,10 +59,14 @@ const UserActions = () => {
 
   return (
     <div className="flex gap-4">
-      <Link to="/login" className="btn btn-outline btn-primary">
+      <Link
+        onClick={closeMenu}
+        to="/login"
+        className="btn btn-outline btn-primary"
+      >
         Login
       </Link>
-      <Link to="/register" className="btn btn-primary">
+      <Link onClick={closeMenu} to="/register" className="btn btn-primary">
         Register
       </Link>
     </div>
