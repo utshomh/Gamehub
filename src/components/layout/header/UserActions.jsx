@@ -26,19 +26,19 @@ const UserActions = ({ closeMenu }) => {
   if (user) {
     return (
       <div className="dropdown dropdown-end">
-        <motion.div
+        <figure
           tabIndex={0}
           role="button"
           className="w-12 h-12 bg-base-300 border-2 border-base-200 hover:border-accent rounded-full cursor-pointer transition-colors duration-300"
-          whileHover={{ rotate: 10, scale: 1.025 }}
-          transition={{ type: "spring", stiffness: 300 }}
         >
-          <img
+          <motion.img
             src={user.photoURL}
             alt="User Avatar"
-            className="w-full h-full object-cover rounded-full"
+            className="w-full h-full object-fill rounded-full"
+            whileHover={{ scale: 1.15, y: -5 }}
+            transition={{ type: "spring", stiffness: 250 }}
           />
-        </motion.div>
+        </figure>
 
         <ul
           tabIndex={1}

@@ -14,7 +14,7 @@ const Logo = ({ size = 16 }) => {
 
   const textVariants = {
     initial: { x: 0 },
-    hover: { x: -25, transition: { type: "spring", stiffness: 300 } },
+    hover: { x: -25, transition: { type: "spring", stiffness: 250 } },
   };
 
   return (

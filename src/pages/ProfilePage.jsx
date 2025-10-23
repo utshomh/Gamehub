@@ -22,8 +22,8 @@ const ProfilePage = () => {
             src={user.photoURL}
             alt="User Avatar"
             className="w-full h-full object-cover"
-            whileHover={{ rotate: 15, scale: 1.025 }}
-            transition={{ type: "spring", stiffness: 300 }}
+            whileHover={{ scale: 1.25 }}
+            transition={{ type: "spring", stiffness: 250 }}
           />
         </figure>
 
