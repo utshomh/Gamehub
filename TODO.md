@@ -62,9 +62,9 @@
 - ✅ My Profile Page
   - ✅ Show user info (name, email, photo)
   - ✅ Add “Update Info” button → Update page
-- 🚀 Update Info Page
-  - 🚀 Form with Name & Photo URL
-  - 🚀 Update Firebase profile on submit
+- ✅ Update Info Page
+  - ✅ Form with Name & Photo URL
+  - ✅ Update Firebase profile on submit
 - ✅ 404 Page
   - ✅ Custom design with navigation back to home
 - ✅ Additional Route

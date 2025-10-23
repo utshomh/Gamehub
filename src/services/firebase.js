@@ -149,5 +149,28 @@ export const requestPasswordReset = async (email) => {
   }
 };
 
+export const updateUser = async (user, displayName, photoURL) => {
+  try {
+    await updateProfile(user, { displayName, photoURL });
+
+    return {
+      success: true,
+      user: { ...user, displayName, photoURL },
+      message: "Updated successfully!",
+    };
+  } catch (error) {
+    let message;
+    switch (error.code) {
+      case "auth/network-request-failed":
+        message = "Network error. Please try again.";
+        break;
+      default:
+        message = error.message || "An unknown error occurred.";
+    }
+
+    return { success: false, message };
+  }
+};
+
 export const subscribeToAuthStateChange = (callback) =>
   onAuthStateChanged(auth, callback);

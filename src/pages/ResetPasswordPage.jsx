@@ -70,13 +70,15 @@ const ResetPasswordPage = () => {
             )}
           </div>
 
-          <button
+          <motion.button
             type="submit"
             className="mt-4 btn btn-primary"
             disabled={formIsSubmitting}
+            whileHover={{ scale: 1.05 }}
+            whileTap={{ scale: 0.95 }}
           >
             {formIsSubmitting ? "Sending..." : "Send"}
-          </button>
+          </motion.button>
 
           <div className="divider">OR</div>
 

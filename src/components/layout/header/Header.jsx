@@ -22,7 +22,7 @@ const Header = () => {
   return (
     <Wrapper
       as="header"
-      className="navbar bg-base-200 shadow-md px-6 sticky top-0 z-10"
+      className="navbar bg-base-200 shadow-md px-6 sticky top-0 z-10 border-b border-base-300"
     >
       {/* Logo */}
       <div className="flex-1">
