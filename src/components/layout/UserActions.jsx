@@ -1,13 +1,17 @@
 import { Link } from "react-router";
+import { logoutUser } from "../../services/firebase";
 import { useAuth } from "../../contexts/AuthContext";
 import Loading from "../shared/Loading";
 
 const UserActions = () => {
-  const { user, isLoading } = useAuth();
+  const { user, authIsReady, clearUser } = useAuth();
 
-  const handleLogout = () => {};
+  const handleLogout = async () => {
+    await logoutUser();
+    clearUser();
+  };
 
-  if (isLoading) return <Loading />;
+  if (!authIsReady) return <Loading />;
 
   if (user) {
     return (

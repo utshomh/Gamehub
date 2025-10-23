@@ -45,16 +45,16 @@
 - 🚀 Game Details Page (Protected)
   - 🚀 Display full game info from JSON
   - 🚀 Redirect unauthenticated users to Login
-- 🚀 Login Page
-  - 🚀 Email + Password login
-  - 🚀 Google login
-  - 🚀 Forgot password link
-  - 🚀 Link to Register page
-- 🚀 Register Page
-  - 🚀 Name, Email, Photo URL, Password
-  - 🚀 Password validation (uppercase, lowercase, min 6 chars)
-  - 🚀 Google login
-  - 🚀 Link to Login page
+- ✅ Login Page
+  - ✅ Email + Password login
+  - ✅ Google login
+  - ✅ Forgot password link
+  - ✅ Link to Register page
+- ✅ Register Page
+  - ✅ Name, Email, Photo URL, Password
+  - ✅ Password validation (uppercase, lowercase, min 6 chars)
+  - ✅ Google login
+  - ✅ Link to Login page
 - 🚀 Forgot Password Page
   - 🚀 Form with email field
   - 🚀 Auto-fill email from login page if available

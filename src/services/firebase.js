@@ -6,8 +6,9 @@ import {
   signInWithEmailAndPassword,
   signInWithPopup,
   signOut,
+  onAuthStateChanged,
+  GoogleAuthProvider,
 } from "firebase/auth";
-import { getImageUrlByInitials } from "./dicebear";
 
 const firebaseConfig = {
   apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
@@ -21,14 +22,10 @@ const firebaseConfig = {
 const app = initializeApp(firebaseConfig);
 const auth = getAuth(app);
 
-export const registerUser = async (
-  email,
-  password,
-  displayName,
-  onProgress
-) => {
+export const GoogleProvider = new GoogleAuthProvider();
+
+export const registerUser = async (email, password, displayName, photoURL) => {
   try {
-    onProgress?.("Creating user account...");
     const userCredential = await createUserWithEmailAndPassword(
       auth,
       email,
@@ -36,24 +33,14 @@ export const registerUser = async (
     );
     const user = userCredential.user;
 
-    onProgress?.("Generating user photo...");
-    const photoURL = getImageUrlByInitials(displayName);
-
-    onProgress?.("Updating profile...");
     await updateProfile(user, { displayName, photoURL });
 
-    return { success: true, user, message: "Registration complete!" };
+    return { success: true, user, message: "Registered successfully!" };
   } catch (error) {
     let message;
     switch (error.code) {
       case "auth/email-already-in-use":
-        message = "This email is already registered.";
-        break;
-      case "auth/invalid-email":
-        message = "Invalid email format.";
-        break;
-      case "auth/weak-password":
-        message = "Password is too weak.";
+        message = "Provided email is already registered.";
         break;
       case "auth/network-request-failed":
         message = "Network error. Please try again.";
@@ -62,7 +49,7 @@ export const registerUser = async (
         message = error.message || "An unknown error occurred.";
     }
 
-    return { success: false, message, code: error.code };
+    return { success: false, message };
   }
 };
 
@@ -73,21 +60,16 @@ export const loginUser = async (email, password) => {
       email,
       password
     );
-    return { success: true, user: userCredential.user };
+    return {
+      success: true,
+      user: userCredential.user,
+      message: "Logged in successfully!",
+    };
   } catch (error) {
     let message;
     switch (error.code) {
-      case "auth/invalid-email":
-        message = "Invalid email address.";
-        break;
-      case "auth/user-disabled":
-        message = "This account has been disabled.";
-        break;
-      case "auth/user-not-found":
-        message = "No user found with this email.";
-        break;
-      case "auth/wrong-password":
-        message = "Incorrect password.";
+      case "auth/invalid-credential":
+        message = "Invalid credential";
         break;
       case "auth/network-request-failed":
         message = "Network error. Please try again.";
@@ -96,14 +78,18 @@ export const loginUser = async (email, password) => {
         message = error.message || "Login failed. Please try again.";
     }
 
-    return { success: false, error: message, code: error.code };
+    return { success: false, message };
   }
 };
 
 export const loginWithProvider = async (provider) => {
   try {
     const userCredential = await signInWithPopup(auth, provider);
-    return { success: true, user: userCredential.user };
+    return {
+      success: true,
+      user: userCredential.user,
+      message: "Logged in successfully!",
+    };
   } catch (error) {
     let message;
     switch (error.code) {
@@ -123,7 +109,7 @@ export const loginWithProvider = async (provider) => {
         message = error.message || "Login with provider failed.";
     }
 
-    return { success: false, error: message, code: error.code };
+    return { success: false, message };
   }
 };
 
@@ -133,6 +119,9 @@ export const logoutUser = async () => {
     return { success: true, message: "Logged out successfully." };
   } catch (error) {
     let message = error.message || "Logout failed. Please try again.";
-    return { success: false, error: message, code: error.code };
+    return { success: false, message };
   }
 };
+
+export const subscribeToAuthStateChange = (callback) =>
+  onAuthStateChanged(auth, callback);

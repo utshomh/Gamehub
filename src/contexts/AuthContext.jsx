@@ -1,11 +1,12 @@
-import { use, useState, createContext } from "react";
+import { use, useState, useEffect, createContext } from "react";
+import { subscribeToAuthStateChange } from "../services/firebase.js";
 
 const AuthContext = createContext({
   user: null,
-  isLoading: true,
+  authIsReady: false,
   // eslint-disable-next-line no-unused-vars
-  login: (user) => {},
-  logout: () => {},
+  setUser: (user) => {},
+  clearUser: () => {},
 });
 
 // eslint-disable-next-line react-refresh/only-export-components
@@ -18,19 +19,30 @@ export const useAuth = () => {
 };
 
 const AuthProvider = ({ children }) => {
-  const [user, setUser] = useState(null);
-  const [isLoading, setIsLoading] = useState(false);
+  const [currentUser, setCurrentUser] = useState(null);
+  const [authIsReady, setAuthIsReady] = useState(true);
 
-  const login = (user) => {
-    console.log(user);
-    setUser(user);
-    setIsLoading(false);
+  const setUser = (currentUser) => {
+    setCurrentUser(currentUser);
+    setAuthIsReady(true);
   };
 
-  const logout = () => {};
+  const clearUser = () => setCurrentUser(null);
+
+  useEffect(() => {
+    setAuthIsReady(false);
+    const unsubscribe = subscribeToAuthStateChange((currentUser) => {
+      setCurrentUser(currentUser);
+      setAuthIsReady(true);
+    });
+
+    return () => unsubscribe();
+  }, [currentUser]);
 
   return (
-    <AuthContext.Provider value={{ user, isLoading, login, logout }}>
+    <AuthContext.Provider
+      value={{ user: currentUser, authIsReady, setUser, clearUser }}
+    >
       {children}
     </AuthContext.Provider>
   );

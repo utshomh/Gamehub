@@ -1,6 +1,6 @@
-import { useState } from "react";
 import { Link, NavLink } from "react-router";
 import { FiMenu, FiX } from "react-icons/fi";
+import useToggle from "../../hooks/useToggle";
 import Wrapper from "./Wrapper";
 import UserActions from "./UserActions";
 
@@ -10,12 +10,12 @@ const NAV_ITEMS = [
 ];
 
 const Header = () => {
-  const [menuIsOpen, setMenuIsOpen] = useState(false);
+  const { value: menuIsOpen, toggle: toggleMenu, set: setMenu } = useToggle();
 
   return (
     <Wrapper
       as="header"
-      className="navbar bg-base-100 shadow-md px-6 sticky top-0 z-10"
+      className="navbar bg-base-200 shadow-md px-6 sticky top-0 z-10"
     >
       {/* Logo */}
       <div className="flex-1">
@@ -55,7 +55,7 @@ const Header = () => {
 
       {/* Mobile Menu Button */}
       <button
-        onClick={() => setMenuIsOpen(!menuIsOpen)}
+        onClick={toggleMenu}
         className="md:hidden text-2xl text-base-content hover:text-accent transition-colors z-50"
       >
         {menuIsOpen ? <FiX /> : <FiMenu />}
@@ -68,7 +68,7 @@ const Header = () => {
             <NavLink
               key={path}
               to={path}
-              onClick={() => setMenuIsOpen(false)}
+              onClick={() => setMenu(false)}
               className={({ isActive }) =>
                 `text-lg ${
                   isActive ? "text-accent font-semibold" : "text-base-content"
