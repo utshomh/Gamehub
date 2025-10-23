@@ -1,4 +1,4 @@
-import { Link } from "react-router";
+import { Link, useLocation, useNavigate } from "react-router";
 // eslint-disable-next-line no-unused-vars
 import { motion } from "framer-motion";
 import { useForm } from "react-hook-form";
@@ -25,6 +25,8 @@ const LoginPage = () => {
     handleSubmit,
     formState: { errors: formErrors, isSubmitting: formIsSubmitting },
   } = useForm();
+  const { state: redirectTo } = useLocation();
+  const navigate = useNavigate();
 
   const email = watch("email");
 
@@ -33,6 +35,7 @@ const LoginPage = () => {
       setUser(user);
       resetForm();
       showToast(message);
+      navigate(redirectTo || "/");
     } else {
       showToast(message, "error");
     }
@@ -58,7 +61,7 @@ const LoginPage = () => {
 
       <motion.form
         onSubmit={handleSubmit(handleLogin)}
-        className="w-full max-w-sm mx-auto mt-16"
+        className="w-full max-w-sm mx-auto"
         initial={{ opacity: 0, y: 25 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.5 }}
@@ -126,7 +129,11 @@ const LoginPage = () => {
           </div>
 
           <div className="mt-2">
-            <Link to="/reset-password" className="link link-hover text-sm">
+            <Link
+              to="/reset-password"
+              state={email}
+              className="link link-hover text-sm"
+            >
               Forgot password?
             </Link>
           </div>
@@ -135,7 +142,6 @@ const LoginPage = () => {
             <span>Don't have an account? </span>
             <Link
               to="/register"
-              state={{ email }}
               className="underline text-accent font-semibold"
             >
               Register

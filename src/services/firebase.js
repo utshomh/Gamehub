@@ -6,6 +6,7 @@ import {
   signInWithEmailAndPassword,
   signInWithPopup,
   signOut,
+  sendPasswordResetEmail,
   onAuthStateChanged,
   GoogleAuthProvider,
 } from "firebase/auth";
@@ -119,6 +120,31 @@ export const logoutUser = async () => {
     return { success: true, message: "Logged out successfully." };
   } catch (error) {
     let message = error.message || "Logout failed. Please try again.";
+    return { success: false, message };
+  }
+};
+
+export const requestPasswordReset = async (email) => {
+  try {
+    await sendPasswordResetEmail(auth, email);
+    return {
+      success: true,
+      message: "A password reset link has been sent to your email address.",
+    };
+  } catch (error) {
+    let message;
+
+    switch (error.code) {
+      case "auth/user-not-found":
+        message = "No user found with that email address.";
+        break;
+      case "auth/too-many-requests":
+        message = "Too many requests. Please try again later.";
+        break;
+      default:
+        message = error.message || "Failed to send password reset email.";
+    }
+
     return { success: false, message };
   }
 };

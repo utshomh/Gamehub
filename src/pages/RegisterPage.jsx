@@ -1,4 +1,4 @@
-import { Link } from "react-router";
+import { Link, useNavigate } from "react-router";
 // eslint-disable-next-line no-unused-vars
 import { motion } from "framer-motion";
 import { useForm } from "react-hook-form";
@@ -24,12 +24,14 @@ const RegisterPage = () => {
     handleSubmit,
     formState: { errors: formErrors, isSubmitting: formIsSubmitting },
   } = useForm();
+  const navigate = useNavigate();
 
   const handleAuthResult = (success, user, message) => {
     if (success) {
       setUser(user);
       resetForm();
       showToast(message);
+      navigate("/");
     } else {
       showToast(message, "error");
     }
@@ -60,7 +62,7 @@ const RegisterPage = () => {
 
       <motion.form
         onSubmit={handleSubmit(handleRegister)}
-        className="w-full max-w-sm mx-auto mt-16"
+        className="w-full max-w-sm mx-auto"
         initial={{ opacity: 0, y: 25 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.5 }}

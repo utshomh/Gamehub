@@ -55,10 +55,10 @@
   - ✅ Password validation (uppercase, lowercase, min 6 chars)
   - ✅ Google login
   - ✅ Link to Login page
-- 🚀 Forgot Password Page
-  - 🚀 Form with email field
-  - 🚀 Auto-fill email from login page if available
-  - 🚀 Redirect to Gmail after reset
+- ✅ Forgot Password Page
+  - ✅ Form with email field
+  - ✅ Auto-fill email from login page if available
+  - ✅ Redirect to Gmail after reset
 - 🚀 My Profile Page
   - 🚀 Show user info (name, email, photo)
   - 🚀 Add “Update Info” button → Update page
