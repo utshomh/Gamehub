@@ -2,7 +2,7 @@ import { use, useState, useEffect, createContext } from "react";
 import { subscribeToAuthStateChange } from "../services/firebase.js";
 
 const AuthContext = createContext({
-  user: null,
+  user: { displayName: "", email: "", photoURL: "" },
   authIsReady: false,
   // eslint-disable-next-line no-unused-vars
   setUser: (user) => {},
@@ -20,7 +20,7 @@ export const useAuth = () => {
 
 const AuthProvider = ({ children }) => {
   const [currentUser, setCurrentUser] = useState(null);
-  const [authIsReady, setAuthIsReady] = useState(true);
+  const [authIsReady, setAuthIsReady] = useState(false);
 
   const setUser = (currentUser) => {
     setCurrentUser(currentUser);
@@ -30,9 +30,8 @@ const AuthProvider = ({ children }) => {
   const clearUser = () => setCurrentUser(null);
 
   useEffect(() => {
-    setAuthIsReady(false);
-    const unsubscribe = subscribeToAuthStateChange((currentUser) => {
-      setCurrentUser(currentUser);
+    const unsubscribe = subscribeToAuthStateChange((user) => {
+      setCurrentUser(user);
       setAuthIsReady(true);
     });
 

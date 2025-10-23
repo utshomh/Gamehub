@@ -1,6 +1,7 @@
 import { Link } from "react-router";
 import { FaGithub, FaFacebook, FaTwitter, FaLinkedin } from "react-icons/fa";
 import Wrapper from "./Wrapper";
+import Logo from "../shared/Logo";
 
 const Footer = () => {
   return (
@@ -9,16 +10,7 @@ const Footer = () => {
         <div className="w-full flex items-center">
           {/* Logo */}
           <div className="flex-1">
-            <Link to="/" className="flex items-center gap-2">
-              <img
-                src="/logo.png"
-                alt="Gamehub Logo"
-                className="w-12 h-auto rotate-6 hover:scale-105 hover:rotate-0 transition-transform duration-300"
-              />
-              <span className="text-xl font-bold text-primary hidden sm:block">
-                Gamehub
-              </span>
-            </Link>
+            <Logo />
           </div>
 
           {/* Social Links */}

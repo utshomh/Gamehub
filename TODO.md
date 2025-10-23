@@ -59,9 +59,9 @@
   - ✅ Form with email field
   - ✅ Auto-fill email from login page if available
   - ✅ Redirect to Gmail after reset
-- 🚀 My Profile Page
-  - 🚀 Show user info (name, email, photo)
-  - 🚀 Add “Update Info” button → Update page
+- ✅ My Profile Page
+  - ✅ Show user info (name, email, photo)
+  - ✅ Add “Update Info” button → Update page
 - 🚀 Update Info Page
   - 🚀 Form with Name & Photo URL
   - 🚀 Update Firebase profile on submit

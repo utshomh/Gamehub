@@ -13,7 +13,7 @@ const NotFoundPage = () => {
     <>
       <RouteTitle title="404" />
 
-      <div className="min-h-screen flex flex-col items-center justify-center bg-base-100 text-base-content px-4">
+      <div className="min-h-screen flex flex-col items-center justify-center bg-base-200 text-base-content px-4">
         <motion.h1
           className="text-[8rem] font-extrabold text-secondary mb-4"
           initial={{ scale: 0 }}
@@ -46,9 +46,6 @@ const NotFoundPage = () => {
           className="btn btn-primary btn-lg flex items-center gap-2"
           whileHover={{ scale: 1.05 }}
           whileTap={{ scale: 0.95 }}
-          initial={{ opacity: 0, y: 25 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.75, duration: 0.5 }}
         >
           <FiArrowLeft size={20} /> Go Home
         </motion.button>

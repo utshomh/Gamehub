@@ -1,8 +1,9 @@
-import { Link, NavLink } from "react-router";
+import { NavLink } from "react-router";
 import { FiMenu, FiX } from "react-icons/fi";
-import useToggle from "../../hooks/useToggle";
-import Wrapper from "./Wrapper";
+import useToggle from "../../../hooks/useToggle";
+import Wrapper from "../Wrapper";
 import UserActions from "./UserActions";
+import Logo from "../../shared/Logo";
 
 const NAV_ITEMS = [
   { path: "/", label: "Home" },
@@ -25,16 +26,7 @@ const Header = () => {
     >
       {/* Logo */}
       <div className="flex-1">
-        <Link to="/" className="flex items-center gap-2">
-          <img
-            src="/logo.png"
-            alt="Gamehub Logo"
-            className="w-16 h-auto rotate-6 hover:scale-105 hover:rotate-0 transition-transform duration-300"
-          />
-          <span className="text-xl font-bold text-primary hidden sm:block">
-            Gamehub
-          </span>
-        </Link>
+        <Logo />
       </div>
 
       {/* Desktop Nav */}

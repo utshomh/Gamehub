@@ -1,8 +1,10 @@
 import { Link } from "react-router";
-import { logoutUser } from "../../services/firebase";
-import { useAuth } from "../../providers/AuthProvider";
-import { useToast } from "../../providers/ToastProvider";
-import Loading from "../shared/Loading";
+// eslint-disable-next-line no-unused-vars
+import { motion } from "framer-motion";
+import { logoutUser } from "../../../services/firebase";
+import { useAuth } from "../../../providers/AuthProvider";
+import { useToast } from "../../../providers/ToastProvider";
+import Loading from "../../shared/Loading";
 
 const UserActions = ({ closeMenu }) => {
   const { user, authIsReady, clearUser } = useAuth();
@@ -24,21 +26,23 @@ const UserActions = ({ closeMenu }) => {
   if (user) {
     return (
       <div className="dropdown dropdown-end">
-        <div
+        <motion.div
           tabIndex={0}
           role="button"
           className="w-12 h-12 bg-base-300 border-2 border-base-200 hover:border-accent rounded-full cursor-pointer transition-colors duration-300"
+          whileHover={{ rotate: 10, scale: 1.025 }}
+          transition={{ type: "spring", stiffness: 300 }}
         >
           <img
             src={user.photoURL}
             alt="User Avatar"
             className="w-full h-full object-cover rounded-full"
           />
-        </div>
+        </motion.div>
 
         <ul
-          tabIndex={0}
-          className="mt-3 p-4 shadow menu menu-sm dropdown-content bg-base-200 rounded-box w-fit min-w-52 space-y-2"
+          tabIndex={1}
+          className="mt-3 p-4 shadow menu menu-sm dropdown-content bg-base-300 rounded-box w-fit min-w-52 space-y-2"
         >
           <li>
             <Link

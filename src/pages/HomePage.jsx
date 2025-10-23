@@ -21,8 +21,20 @@ const HomePage = () => {
           curated gaming world. Sign in to start your adventure!
         </p>
         <div className="mt-8 flex gap-4">
-          <button className="btn btn-primary btn-lg">Get Started</button>
-          <button className="btn btn-secondary btn-lg">Learn More</button>
+          <motion.button
+            className="btn btn-primary btn-lg"
+            whileHover={{ scale: 1.05 }}
+            whileTap={{ scale: 0.95 }}
+          >
+            Get Started
+          </motion.button>
+          <motion.button
+            className="btn btn-secondary btn-lg"
+            whileHover={{ scale: 1.05 }}
+            whileTap={{ scale: 0.95 }}
+          >
+            Learn More
+          </motion.button>
         </div>
       </motion.main>
     </>

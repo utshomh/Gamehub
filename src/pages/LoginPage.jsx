@@ -148,13 +148,15 @@ const LoginPage = () => {
             </Link>
           </div>
 
-          <button
+          <motion.button
             type="submit"
             className="btn btn-primary"
             disabled={formIsSubmitting}
+            whileHover={{ scale: 1.05 }}
+            whileTap={{ scale: 0.95 }}
           >
             {formIsSubmitting ? "Logging in..." : "Login"}
-          </button>
+          </motion.button>
 
           <div className="divider">OR</div>
 

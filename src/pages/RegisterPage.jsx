@@ -171,12 +171,14 @@ const RegisterPage = () => {
             </Link>
           </div>
 
-          <button
-            className="btn btn-primary w-full hover:btn-secondary transition-colors"
+          <motion.button
+            className="btn btn-primary w-full transition-colors"
             disabled={formIsSubmitting}
+            whileHover={{ scale: 1.05 }}
+            whileTap={{ scale: 0.95 }}
           >
             {formIsSubmitting ? "Registering" : "Register"}
-          </button>
+          </motion.button>
 
           <div className="divider">OR</div>
 

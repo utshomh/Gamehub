@@ -1,3 +1,4 @@
+import { Link } from "react-router";
 // eslint-disable-next-line no-unused-vars
 import { motion } from "framer-motion";
 import RouteTitle from "../components/router/RouteTitle";
@@ -50,9 +51,9 @@ const AboutPage = () => {
 
           <p className="text-lg text-center font-semibold mt-6">
             Ready to explore?{" "}
-            <a href="/" className="text-primary underline">
+            <Link to="/" className="text-primary underline">
               Go to the homepage
-            </a>{" "}
+            </Link>{" "}
             and start your adventure!
           </p>
         </section>
