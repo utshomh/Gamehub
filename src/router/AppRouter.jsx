@@ -1,5 +1,6 @@
-import { createBrowserRouter, RouterProvider } from "react-router";
 import { lazy, Suspense } from "react";
+import { createBrowserRouter, RouterProvider } from "react-router";
+import { fetchGames } from "../lib/fetchers";
 import AppLayout from "../layouts/AppLayout";
 import ProtectedRoute from "../components/router/ProtectedRoute";
 import InlineLoader from "../components/shared/InlineLoader";
@@ -11,6 +12,7 @@ const RegisterPage = lazy(() => import("../pages/RegisterPage"));
 const ResetPasswordPage = lazy(() => import("../pages/ResetPasswordPage"));
 const ProfilePage = lazy(() => import("../pages/ProfilePage"));
 const UpdateProfilePage = lazy(() => import("../pages/UpdateProfilePage"));
+const GamePage = lazy(() => import("../pages/GamePage"));
 const NotFoundPage = lazy(() => import("../pages/NotFoundPage"));
 
 const router = createBrowserRouter([
@@ -74,6 +76,18 @@ const router = createBrowserRouter([
           <Suspense fallback={<InlineLoader size="xl" />}>
             <ProtectedRoute>
               <UpdateProfilePage />
+            </ProtectedRoute>
+          </Suspense>
+        ),
+      },
+      {
+        path: "game/:id",
+        loader: fetchGames,
+        hydrateFallbackElement: <InlineLoader />,
+        element: (
+          <Suspense fallback={<InlineLoader size="xl" />}>
+            <ProtectedRoute>
+              <GamePage />
             </ProtectedRoute>
           </Suspense>
         ),

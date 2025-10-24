@@ -1,15 +1,11 @@
 import { use } from "react";
 import Slider from "../../shared/Slider";
 
-const Banner = ({ appsFetcher }) => {
-  const apps = use(appsFetcher);
+const Banner = ({ gamesFetcher }) => {
+  const apps = use(gamesFetcher);
   const images = apps.map((app) => app.coverPhoto);
 
-  return (
-    <div className="relative">
-      <Slider images={images} />
-    </div>
-  );
+  return <Slider images={images} />;
 };
 
 export default Banner;

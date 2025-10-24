@@ -20,18 +20,18 @@ const Newsletter = () => {
     <section className="border border-base-300 rounded-box p-8 shadow-md max-w-2xl mx-auto text-center space-y-6">
       <motion.h2
         className="text-3xl md:text-4xl font-semibold text-primary-content"
-        initial={{ opacity: 0, y: -20 }}
+        initial={{ opacity: 0.1, y: 10 }}
         whileInView={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.6 }}
+        transition={{ delay: 0.1 }}
       >
         Stay Updated 🚀
       </motion.h2>
 
       <motion.p
         className="text-base md:text-lg text-base-content/80 max-w-lg mx-auto"
-        initial={{ opacity: 0 }}
-        whileInView={{ opacity: 1 }}
-        transition={{ delay: 0.2, duration: 0.6 }}
+        initial={{ opacity: 0.1, y: 10 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        transition={{ delay: 0.1 }}
       >
         Join our newsletter to receive the latest updates, exclusive content,
         and special offers—straight to your inbox.
@@ -40,9 +40,9 @@ const Newsletter = () => {
       <motion.form
         onSubmit={handleSubscribe}
         className="flex flex-col sm:flex-row gap-3 justify-center items-center"
-        initial={{ opacity: 0.25 }}
-        whileInView={{ opacity: 1 }}
-        transition={{ delay: 0.4, duration: 0.6 }}
+        initial={{ opacity: 0.1, y: 10 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        transition={{ delay: 0.1 }}
       >
         <input
           required

@@ -6,7 +6,7 @@
     "category": "FPS",
     "downloadLink": "https://www.pubgmobile.com/en-US/home.shtml",
     "description": "PUBG Mobile is a fast-paced battle royale game where players fight for survival, strategy, and victory on dynamic maps.",
-    "ratings": "4.5",
+    "rating": "4.5",
     "developer": "Krafton"
   },
   {
@@ -16,7 +16,7 @@
     "category": "FPS",
     "downloadLink": "https://www.callofduty.com/mobile",
     "description": "COD Mobile brings the iconic Call of Duty experience to mobile with exciting multiplayer and battle royale modes.",
-    "ratings": "4.6",
+    "rating": "4.6",
     "developer": "Activision"
   },
   {
@@ -26,7 +26,7 @@
     "category": "Battle Royale",
     "downloadLink": "https://www.epicgames.com/fortnite/en-US/home",
     "description": "Fortnite is a vibrant battle royale game with building mechanics, colorful maps, and regular live events.",
-    "ratings": "4.7",
+    "rating": "4.7",
     "developer": "Epic Games"
   },
   {
@@ -36,7 +36,7 @@
     "category": "RPG",
     "downloadLink": "https://genshin.hoyoverse.com/en/",
     "description": "Genshin Impact is an open-world action RPG with elemental magic, exploration, and stunning visuals.",
-    "ratings": "4.8",
+    "rating": "4.8",
     "developer": "miHoYo"
   },
   {
@@ -46,7 +46,7 @@
     "category": "Party",
     "downloadLink": "https://www.innersloth.com/gameAmongUs.php",
     "description": "Among Us is a multiplayer game of teamwork and betrayal where crewmates must identify impostors aboard a spaceship.",
-    "ratings": "4.3",
+    "rating": "4.3",
     "developer": "Innersloth"
   },
   {
@@ -56,7 +56,7 @@
     "category": "Sandbox",
     "downloadLink": "https://www.minecraft.net/en-us",
     "description": "Minecraft is a sandbox game where players can build, explore, and survive in procedurally generated worlds.",
-    "ratings": "4.9",
+    "rating": "4.9",
     "developer": "Mojang"
   },
   {
@@ -66,7 +66,7 @@
     "category": "Strategy",
     "downloadLink": "https://supercell.com/en/games/clashofclans/",
     "description": "Clash of Clans is a strategy game where players build villages, raise armies, and compete in epic clan wars.",
-    "ratings": "4.4",
+    "rating": "4.4",
     "developer": "Supercell"
   },
   {
@@ -76,7 +76,7 @@
     "category": "MOBA",
     "downloadLink": "https://wildrift.leagueoflegends.com/en-us/",
     "description": "Wild Rift is a mobile MOBA bringing the iconic League of Legends experience to phones with fast-paced 5v5 matches.",
-    "ratings": "4.5",
+    "rating": "4.5",
     "developer": "Riot Games"
   },
   {
@@ -86,7 +86,7 @@
     "category": "Sandbox",
     "downloadLink": "https://www.roblox.com/",
     "description": "Roblox is a platform where users can create, share, and play millions of games created by the community.",
-    "ratings": "4.2",
+    "rating": "4.2",
     "developer": "Roblox Corporation"
   }
 ]

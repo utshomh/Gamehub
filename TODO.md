@@ -40,11 +40,11 @@
 
 - 🕐 Home Page
   - ✅ Banner (3+ slides)
-  - 🕐 Popular Games section (sorted by rating)
+  - ✅ Popular Games section (sorted by rating)
   - ✅ Newsletter section (email input + subscribe)
-- 🚀 Game Details Page (Protected)
-  - 🚀 Display full game info from JSON
-  - 🚀 Redirect unauthenticated users to Login
+- 🕐 Game Details Page (Protected)
+  - 🕐 Display full game info from JSON
+  - ✅ Redirect unauthenticated users to Login
 - ✅ Login Page
   - ✅ Email + Password login
   - ✅ Google login
@@ -72,9 +72,9 @@
 
 ### Features & Functionality
 
-- 🚀 Protect routes using Private Route component
-- 🚀 Fetch and display JSON game data
-- 🚀 Sort by rating for Popular Games section
+- ✅ Protect routes using Private Route component
+- 🕐 Fetch and display JSON game data
+- ✅ Sort by rating for Popular Games section
 - ✅ Add dynamic tab titles per page
 - ✅ Add animation using Framer Motion
 
