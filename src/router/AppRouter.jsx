@@ -1,14 +1,17 @@
 import { createBrowserRouter, RouterProvider } from "react-router";
+import { lazy, Suspense } from "react";
 import AppLayout from "../layouts/AppLayout";
-import HomePage from "../pages/HomePage";
-import AboutPage from "../pages/AboutPage";
-import NotFoundPage from "../pages/NotFoundPage";
-import LoginPage from "../pages/LoginPage";
-import RegisterPage from "../pages/RegisterPage";
-import ResetPasswordPage from "../pages/ResetPasswordPage";
-import ProfilePage from "../pages/ProfilePage";
 import ProtectedRoute from "../components/router/ProtectedRoute";
-import UpdateProfilePage from "../pages/UpdateProfilePage";
+import InlineLoader from "../components/shared/InlineLoader";
+
+const HomePage = lazy(() => import("../pages/HomePage"));
+const AboutPage = lazy(() => import("../pages/AboutPage"));
+const LoginPage = lazy(() => import("../pages/LoginPage"));
+const RegisterPage = lazy(() => import("../pages/RegisterPage"));
+const ResetPasswordPage = lazy(() => import("../pages/ResetPasswordPage"));
+const ProfilePage = lazy(() => import("../pages/ProfilePage"));
+const UpdateProfilePage = lazy(() => import("../pages/UpdateProfilePage"));
+const NotFoundPage = lazy(() => import("../pages/NotFoundPage"));
 
 const router = createBrowserRouter([
   {
@@ -17,43 +20,74 @@ const router = createBrowserRouter([
     children: [
       {
         path: "",
-        element: <HomePage />,
+        element: (
+          <Suspense fallback={<InlineLoader size="xl" />}>
+            <HomePage />
+          </Suspense>
+        ),
       },
       {
         path: "about",
-        element: <AboutPage />,
+        element: (
+          <Suspense fallback={<InlineLoader size="xl" />}>
+            <AboutPage />
+          </Suspense>
+        ),
       },
       {
         path: "login",
-        element: <LoginPage />,
+        element: (
+          <Suspense fallback={<InlineLoader size="xl" />}>
+            <LoginPage />
+          </Suspense>
+        ),
       },
       {
         path: "register",
-        element: <RegisterPage />,
+        element: (
+          <Suspense fallback={<InlineLoader size="xl" />}>
+            <RegisterPage />
+          </Suspense>
+        ),
       },
       {
         path: "reset-password",
-        element: <ResetPasswordPage />,
+        element: (
+          <Suspense fallback={<InlineLoader size="xl" />}>
+            <ResetPasswordPage />
+          </Suspense>
+        ),
       },
       {
         path: "profile",
         element: (
-          <ProtectedRoute>
-            <ProfilePage />
-          </ProtectedRoute>
+          <Suspense fallback={<InlineLoader size="xl" />}>
+            <ProtectedRoute>
+              <ProfilePage />
+            </ProtectedRoute>
+          </Suspense>
         ),
       },
       {
         path: "update-profile",
         element: (
-          <ProtectedRoute>
-            <UpdateProfilePage />
-          </ProtectedRoute>
+          <Suspense fallback={<InlineLoader size="xl" />}>
+            <ProtectedRoute>
+              <UpdateProfilePage />
+            </ProtectedRoute>
+          </Suspense>
         ),
       },
     ],
   },
-  { path: "/*", element: <NotFoundPage /> },
+  {
+    path: "/*",
+    element: (
+      <Suspense fallback={<InlineLoader size="xl" />}>
+        <NotFoundPage />
+      </Suspense>
+    ),
+  },
 ]);
 
 const AppRouter = () => {

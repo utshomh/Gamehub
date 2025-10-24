@@ -1,7 +1,7 @@
 import { Outlet } from "react-router";
+import Wrapper from "../components/layout/Wrapper";
 import Header from "../components/layout/header/Header";
 import Footer from "../components/layout/Footer";
-import Wrapper from "../components/layout/Wrapper";
 
 const AppLayout = () => {
   return (
