@@ -34,16 +34,16 @@
 - ✅ Navbar: logo, links, login/register or profile pic
 - ✅ Footer design
 - ✅ Implement unique urban-themed UI
-  - 🕐 Make the app responsive (mobile / tablet / desktop)
+  - ✅ Make the app responsive (mobile / tablet / desktop)
 
 ### Pages
 
-- 🕐 Home Page
+- ✅ Home Page
   - ✅ Banner (3+ slides)
   - ✅ Popular Games section (sorted by rating)
   - ✅ Newsletter section (email input + subscribe)
-- 🕐 Game Details Page (Protected)
-  - 🕐 Display full game info from JSON
+- ✅ Game Details Page (Protected)
+  - ✅ Display full game info from JSON
   - ✅ Redirect unauthenticated users to Login
 - ✅ Login Page
   - ✅ Email + Password login
@@ -73,7 +73,7 @@
 ### Features & Functionality
 
 - ✅ Protect routes using Private Route component
-- 🕐 Fetch and display JSON game data
+- ✅ Fetch and display JSON game data
 - ✅ Sort by rating for Popular Games section
 - ✅ Add dynamic tab titles per page
 - ✅ Add animation using Framer Motion

@@ -61,7 +61,7 @@ const Header = () => {
 
       {/* Mobile Dropdown Menu */}
       {menuIsOpen && (
-        <div className="absolute top-0 right-0 w-full min-h-screen bg-base-200 flex flex-col items-center justify-center p-4 rounded shadow-lg gap-4 md:hidden animate-fade-in overflow-hidden">
+        <div className="absolute top-0 right-0 w-full min-h-screen bg-base-200 flex flex-col items-center justify-center p-4 rounded shadow-lg gap-4 md:hidden animate-fade-in overflow-hidden z-40">
           {NAV_ITEMS.map(({ path, label }) => (
             <NavLink
               key={path}

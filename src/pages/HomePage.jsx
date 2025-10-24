@@ -34,7 +34,7 @@ const HomePage = () => {
               Popular Games
             </h2>
           </div>
-          <GameList gamesFetcher={fetchGames()} />
+          <GameList gamesFetcher={fetchGames(6)} />
         </Suspense>
 
         <Newsletter />

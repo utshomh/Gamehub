@@ -82,7 +82,7 @@ const router = createBrowserRouter([
       },
       {
         path: "game/:id",
-        loader: fetchGames,
+        loader: () => fetchGames(),
         hydrateFallbackElement: <InlineLoader />,
         element: (
           <Suspense fallback={<InlineLoader size="xl" />}>
