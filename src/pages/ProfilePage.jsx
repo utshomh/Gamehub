@@ -13,7 +13,7 @@ const ProfilePage = () => {
 
       <motion.div
         className="relative border border-base-300 rounded-2xl shadow-lg w-fit p-12 mx-auto mt-16 flex flex-col items-center"
-        initial={{ opacity: 0, y: 20 }}
+        initial={{ opacity: 0, y: -25 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.5 }}
       >

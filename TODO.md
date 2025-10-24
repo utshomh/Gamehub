@@ -38,10 +38,10 @@
 
 ### Pages
 
-- 🚀 Home Page
-  - 🚀 Banner (3+ slides)
-  - 🚀 Popular Games section (sorted by rating)
-  - 🚀 Newsletter section (email input + subscribe)
+- 🕐 Home Page
+  - ✅ Banner (3+ slides)
+  - 🕐 Popular Games section (sorted by rating)
+  - ✅ Newsletter section (email input + subscribe)
 - 🚀 Game Details Page (Protected)
   - 🚀 Display full game info from JSON
   - 🚀 Redirect unauthenticated users to Login

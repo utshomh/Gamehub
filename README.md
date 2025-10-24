@@ -39,14 +39,17 @@ It aims to create a vibrant platform for gamers and creators alike — combining
 ## 🧰 NPM Packages Used  
 
 | Package | Purpose |
-|----------|----------|
+|---------|---------|
 | **react** | Core frontend library for building UI components. |
 | **react-dom** | Renders React components to the DOM. |
 | **react-router** | Enables SPA routing and navigation. |
-| **firebase** | Handles authentication, hosting, and database operations. |
+| **firebase** | Handles authentication, hosting. |
 | **tailwindcss** | Utility-first CSS framework for rapid UI design. |
 | **daisyui** | Tailwind component library for prebuilt UI elements. |
 | **framer-motion** | Animation library for smooth transitions and effects. |
 | **react-icons** | Provides a wide range of ready-to-use SVG icons. |
+| **axios** | Promise-based HTTP client for making API requests. |
+| **react-hook-form** | Simplifies form handling and validation in React. |
+
 
 ---

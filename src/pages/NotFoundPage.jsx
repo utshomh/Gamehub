@@ -25,7 +25,7 @@ const NotFoundPage = () => {
 
         <motion.h2
           className="text-3xl md:text-4xl font-semibold mb-2 text-accent"
-          initial={{ opacity: 0, y: 25 }}
+          initial={{ opacity: 0, y: -25 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.25, duration: 0.5 }}
         >
