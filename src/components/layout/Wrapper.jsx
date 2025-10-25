@@ -7,7 +7,7 @@ const Wrapper = ({
 }) => {
   return (
     <Tag
-      className={`w-full max-w-7xl mx-auto px-4 xl:px-0 ${className}`}
+      className={`w-full max-w-[1440px] mx-auto px-4 xl:px-0 ${className}`}
       {...props}
     >
       {children}
