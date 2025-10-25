@@ -7,7 +7,7 @@ const AppLayout = () => {
   return (
     <div className="w-full min-h-screen flex flex-col gap-4 justify-between bg-base-200 text-base-content">
       <Header />
-      <Wrapper as="main">
+      <Wrapper as="main" className="my-4">
         <Outlet />
       </Wrapper>
       <Footer />

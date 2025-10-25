@@ -3,6 +3,7 @@ import { FiArrowLeft } from "react-icons/fi";
 // eslint-disable-next-line no-unused-vars
 import { motion } from "framer-motion";
 import RouteTitle from "../components/router/RouteTitle";
+import ScrollToTop from "../components/shared/ScrollToTop";
 
 const NotFoundPage = () => {
   const navigate = useNavigate();
@@ -12,8 +13,9 @@ const NotFoundPage = () => {
   return (
     <>
       <RouteTitle title="404" />
+      <ScrollToTop />
 
-      <div className="min-h-screen flex flex-col items-center justify-center bg-base-200 text-base-content px-4">
+      <div className="min-h-screen flex flex-col items-center justify-center bg-base-200 text-base-content">
         <motion.h1
           className="text-[8rem] font-extrabold text-secondary mb-4"
           initial={{ scale: 0 }}

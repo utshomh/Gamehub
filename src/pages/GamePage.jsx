@@ -1,4 +1,4 @@
-import { useLoaderData, useParams, Link, useNavigate } from "react-router";
+import { useLoaderData, useParams, useNavigate } from "react-router";
 // eslint-disable-next-line no-unused-vars
 import { motion } from "framer-motion";
 import {
@@ -9,6 +9,7 @@ import {
   FaArrowLeft,
 } from "react-icons/fa";
 import RouteTitle from "../components/router/RouteTitle";
+import ScrollToTop from "../components/shared/ScrollToTop";
 
 const GamePage = () => {
   const games = useLoaderData();
@@ -22,8 +23,9 @@ const GamePage = () => {
     return (
       <>
         <RouteTitle title="Game Not Found" />
+        <ScrollToTop />
 
-        <div className="min-h-[70vh] flex flex-col items-center justify-center gap-6 text-center px-4">
+        <div className="min-h-[70vh] flex flex-col items-center justify-center gap-6 text-center">
           <motion.div
             className="text-base-content/75"
             animate={{ rotate: [0, 10, -10, 10, 0] }}
@@ -57,6 +59,8 @@ const GamePage = () => {
   return (
     <>
       <RouteTitle title={game.title} />
+
+      <ScrollToTop />
 
       <motion.div
         className="container mx-auto px-4 py-6 space-y-8"

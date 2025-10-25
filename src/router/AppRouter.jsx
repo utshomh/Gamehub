@@ -3,7 +3,7 @@ import { createBrowserRouter, RouterProvider } from "react-router";
 import { fetchGames } from "../lib/fetchers";
 import AppLayout from "../layouts/AppLayout";
 import ProtectedRoute from "../components/router/ProtectedRoute";
-import InlineLoader from "../components/shared/InlineLoader";
+import Loader from "../components/shared/Loader";
 
 const HomePage = lazy(() => import("../pages/HomePage"));
 const AboutPage = lazy(() => import("../pages/AboutPage"));
@@ -23,7 +23,7 @@ const router = createBrowserRouter([
       {
         path: "",
         element: (
-          <Suspense fallback={<InlineLoader size="xl" />}>
+          <Suspense fallback={<Loader size="xl" />}>
             <HomePage />
           </Suspense>
         ),
@@ -31,7 +31,7 @@ const router = createBrowserRouter([
       {
         path: "about",
         element: (
-          <Suspense fallback={<InlineLoader size="xl" />}>
+          <Suspense fallback={<Loader size="xl" />}>
             <AboutPage />
           </Suspense>
         ),
@@ -39,7 +39,7 @@ const router = createBrowserRouter([
       {
         path: "login",
         element: (
-          <Suspense fallback={<InlineLoader size="xl" />}>
+          <Suspense fallback={<Loader size="xl" />}>
             <LoginPage />
           </Suspense>
         ),
@@ -47,7 +47,7 @@ const router = createBrowserRouter([
       {
         path: "register",
         element: (
-          <Suspense fallback={<InlineLoader size="xl" />}>
+          <Suspense fallback={<Loader size="xl" />}>
             <RegisterPage />
           </Suspense>
         ),
@@ -55,7 +55,7 @@ const router = createBrowserRouter([
       {
         path: "reset-password",
         element: (
-          <Suspense fallback={<InlineLoader size="xl" />}>
+          <Suspense fallback={<Loader size="xl" />}>
             <ResetPasswordPage />
           </Suspense>
         ),
@@ -63,7 +63,7 @@ const router = createBrowserRouter([
       {
         path: "profile",
         element: (
-          <Suspense fallback={<InlineLoader size="xl" />}>
+          <Suspense fallback={<Loader size="xl" />}>
             <ProtectedRoute>
               <ProfilePage />
             </ProtectedRoute>
@@ -73,7 +73,7 @@ const router = createBrowserRouter([
       {
         path: "update-profile",
         element: (
-          <Suspense fallback={<InlineLoader size="xl" />}>
+          <Suspense fallback={<Loader size="xl" />}>
             <ProtectedRoute>
               <UpdateProfilePage />
             </ProtectedRoute>
@@ -83,9 +83,9 @@ const router = createBrowserRouter([
       {
         path: "game/:id",
         loader: () => fetchGames(),
-        hydrateFallbackElement: <InlineLoader />,
+        hydrateFallbackElement: <Loader />,
         element: (
-          <Suspense fallback={<InlineLoader size="xl" />}>
+          <Suspense fallback={<Loader size="xl" />}>
             <ProtectedRoute>
               <GamePage />
             </ProtectedRoute>
@@ -97,7 +97,7 @@ const router = createBrowserRouter([
   {
     path: "/*",
     element: (
-      <Suspense fallback={<InlineLoader size="xl" />}>
+      <Suspense fallback={<Loader size="xl" />}>
         <NotFoundPage />
       </Suspense>
     ),

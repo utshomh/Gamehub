@@ -1,13 +1,15 @@
 // eslint-disable-next-line no-unused-vars
 import { motion } from "framer-motion";
 import RouteTitle from "../components/router/RouteTitle";
+import ScrollToTop from "../components/shared/ScrollToTop";
 
 const AuthLoadingPage = () => {
   return (
     <>
       <RouteTitle title="Loading..." />
+      <ScrollToTop />
 
-      <div className="min-h-screen flex flex-col items-center justify-center bg-base-200 text-base-content px-4">
+      <div className="min-h-screen flex flex-col items-center justify-center bg-base-200 text-base-content">
         <motion.div
           className="w-16 h-16 border-4 border-t-primary border-r-primary border-b-secondary border-l-secondary rounded-full mb-6"
           animate={{ rotate: 360 }}

@@ -1,7 +1,7 @@
 // eslint-disable-next-line no-unused-vars
 import { motion } from "framer-motion";
 
-const InlineLoader = ({ size = "sm" }) => {
+const Loader = ({ size = "sm" }) => {
   const bars = Array.from({ length: 4 });
 
   const sizeMap = {
@@ -35,4 +35,4 @@ const InlineLoader = ({ size = "sm" }) => {
   );
 };
 
-export default InlineLoader;
+export default Loader;

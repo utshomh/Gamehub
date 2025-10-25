@@ -6,6 +6,7 @@ import { useForm } from "react-hook-form";
 import { requestPasswordReset } from "../services/firebase";
 import { useToast } from "../providers/ToastProvider";
 import RouteTitle from "../components/router/RouteTitle";
+import ScrollToTop from "../components/shared/ScrollToTop";
 
 const ResetPasswordPage = () => {
   const { showToast } = useToast();
@@ -37,6 +38,7 @@ const ResetPasswordPage = () => {
   return (
     <>
       <RouteTitle title="Reset Password" />
+      <ScrollToTop />
 
       <motion.form
         onSubmit={handleSubmit(handleResetPassword)}

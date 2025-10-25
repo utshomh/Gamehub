@@ -2,8 +2,9 @@ import { Suspense } from "react";
 // eslint-disable-next-line no-unused-vars
 import { motion } from "framer-motion";
 import { fetchGames, fetchRandomGames } from "../lib/fetchers";
-import BlockLoader from "../components/shared/BlockLoader";
+import Loader from "../components/shared/Loader";
 import RouteTitle from "../components/router/RouteTitle";
+import ScrollToTop from "../components/shared/ScrollToTop";
 import Newsletter from "../components/layout/home/Newsletter";
 import Banner from "../components/layout/home/Banner";
 import GameList from "../components/game/GameList";
@@ -13,6 +14,7 @@ const HomePage = () => {
   return (
     <>
       <RouteTitle title="Home" />
+      <ScrollToTop />
 
       <motion.div
         className="space-y-12"
@@ -20,15 +22,13 @@ const HomePage = () => {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.5 }}
       >
-        <div className="h-2" />
-
-        <Suspense fallback={<BlockLoader />}>
+        <Suspense fallback={<Loader />}>
           <Banner gamesFetcher={fetchRandomGames(5)} />
         </Suspense>
 
         <DiscoverSection />
 
-        <Suspense fallback={<BlockLoader />}>
+        <Suspense fallback={<Loader />}>
           <div className="flex items-center justify-between mb-8" id="popular">
             <h2 className="text-3xl font-bold text-base-content">
               Popular Games

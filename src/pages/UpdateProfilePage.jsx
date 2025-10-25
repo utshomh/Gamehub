@@ -7,6 +7,7 @@ import { updateUser } from "../services/firebase";
 import { useAuth } from "../providers/AuthProvider";
 import { useToast } from "../providers/ToastProvider";
 import RouteTitle from "../components/router/RouteTitle";
+import ScrollToTop from "../components/shared/ScrollToTop";
 
 const UpdateProfilePage = () => {
   const { user, setUser } = useAuth();
@@ -43,6 +44,7 @@ const UpdateProfilePage = () => {
   return (
     <>
       <RouteTitle title="Update Profile" />
+      <ScrollToTop />
 
       <motion.form
         onSubmit={handleSubmit(handleUpdateUser)}

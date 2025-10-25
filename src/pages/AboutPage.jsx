@@ -2,11 +2,13 @@ import { Link } from "react-router";
 // eslint-disable-next-line no-unused-vars
 import { motion } from "framer-motion";
 import RouteTitle from "../components/router/RouteTitle";
+import ScrollToTop from "../components/shared/ScrollToTop";
 
 const AboutPage = () => {
   return (
     <>
       <RouteTitle title="About" />
+      <ScrollToTop />
 
       <motion.div
         initial={{ opacity: 0, y: -25 }}

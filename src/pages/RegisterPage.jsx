@@ -13,6 +13,7 @@ import { useAuth } from "../providers/AuthProvider";
 import { useToast } from "../providers/ToastProvider";
 import useToggle from "../hooks/useToggle";
 import RouteTitle from "../components/router/RouteTitle";
+import ScrollToTop from "../components/shared/ScrollToTop";
 
 const RegisterPage = () => {
   const { setUser } = useAuth();
@@ -59,6 +60,7 @@ const RegisterPage = () => {
   return (
     <>
       <RouteTitle title="Register" />
+      <ScrollToTop />
 
       <motion.form
         onSubmit={handleSubmit(handleRegister)}

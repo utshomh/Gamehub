@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import { logoutUser } from "../../../services/firebase";
 import { useAuth } from "../../../providers/AuthProvider";
 import { useToast } from "../../../providers/ToastProvider";
-import InlineLoader from "../../shared/InlineLoader";
+import Loader from "../../shared/Loader";
 
 const UserActions = ({ closeMenu }) => {
   const { user, authIsReady, clearUser } = useAuth();
@@ -21,7 +21,7 @@ const UserActions = ({ closeMenu }) => {
     }
   };
 
-  if (!authIsReady) return <InlineLoader />;
+  if (!authIsReady) return <Loader />;
 
   if (user) {
     return (
