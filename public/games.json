@@ -1,21 +1,21 @@
 [
   {
     "id": "1",
-    "title": "PlayerUnknown's Battlegrounds: PUBG",
+    "title": "PUBG Mobile",
     "coverPhoto": "https://wallpapercave.com/wp/wp3276758.jpg",
     "category": "FPS",
     "downloadLink": "https://www.pubgmobile.com/en-US/home.shtml",
-    "description": "PUBG Mobile is a fast-paced battle royale game where players fight for survival, strategy, and victory on dynamic maps.",
+    "description": "Jump into a 100-player battle royale where survival, tactics and fast reflexes matter. Drop in, scavenge, strategize and be last one standing.",
     "rating": "4.5",
     "developer": "Krafton"
   },
   {
     "id": "2",
-    "title": "Call of Duty: Mobile",
+    "title": "COD Mobile",
     "coverPhoto": "https://wallpapercave.com/wp/wp12053288.jpg",
     "category": "FPS",
     "downloadLink": "https://www.callofduty.com/mobile",
-    "description": "COD Mobile brings the iconic Call of Duty experience to mobile with exciting multiplayer and battle royale modes.",
+    "description": "Brings the iconic Call of Duty multiplayer and battle-royale action to mobile – classic maps, fast matches and cinematic FPS thrills.",
     "rating": "4.6",
     "developer": "Activision"
   },
@@ -25,7 +25,7 @@
     "coverPhoto": "https://wallpapercave.com/wp/wp6967832.jpg",
     "category": "Battle Royale",
     "downloadLink": "https://www.epicgames.com/fortnite/en-US/home",
-    "description": "Fortnite is a vibrant battle royale game with building mechanics, colorful maps, and regular live events.",
+    "description": "A vibrant take on battle royale: build, shoot, explore ever-changing maps and live through regular in-game events with friends.",
     "rating": "4.7",
     "developer": "Epic Games"
   },
@@ -35,47 +35,47 @@
     "coverPhoto": "https://wallpapercave.com/wp/wp12516993.jpg",
     "category": "RPG",
     "downloadLink": "https://genshin.hoyoverse.com/en/",
-    "description": "Genshin Impact is an open-world action RPG with elemental magic, exploration, and stunning visuals.",
+    "description": "Explore a gorgeous open world, harness elemental magic, uncover secrets and take on epic bosses in this action-RPG adventure.",
     "rating": "4.8",
     "developer": "miHoYo"
   },
   {
     "id": "5",
     "title": "Among Us",
-    "coverPhoto": "https://wallpapers.com/images/high/among-us-sus-sial9i50cpqo0nr9.webp",
+    "coverPhoto": "https://wallpapercave.com/wp/wp9754995.jpg",
     "category": "Party",
     "downloadLink": "https://www.innersloth.com/gameAmongUs.php",
-    "description": "Among Us is a multiplayer game of teamwork and betrayal where crewmates must identify impostors aboard a spaceship.",
+    "description": "A multiplayer game of betrayal and teamwork: crewmates complete tasks aboard a spaceship while impostors sabotage and eliminate them in plain sight.",
     "rating": "4.3",
     "developer": "Innersloth"
   },
   {
     "id": "6",
     "title": "Minecraft",
-    "coverPhoto": "https://wallpapers.com/images/high/minecraft-dungeons-creeping-winter-wg4aikosrks34w59.webp",
+    "coverPhoto": "https://wallpapercave.com/wp/wp15705064.jpg",
     "category": "Sandbox",
     "downloadLink": "https://www.minecraft.net/en-us",
-    "description": "Minecraft is a sandbox game where players can build, explore, and survive in procedurally generated worlds.",
+    "description": "Build, explore and survive in procedurally-generated worlds where your imagination is the only limit — from humble shelters to grand castles.",
     "rating": "4.9",
     "developer": "Mojang"
   },
   {
     "id": "7",
     "title": "Clash of Clans",
-    "coverPhoto": "https://wallpapercave.com/wp/wp7429469.jpg",
+    "coverPhoto": "https://wallpapercave.com/wp/wp12335529.jpg",
     "category": "Strategy",
     "downloadLink": "https://supercell.com/en/games/clashofclans/",
-    "description": "Clash of Clans is a strategy game where players build villages, raise armies, and compete in epic clan wars.",
+    "description": "Raise your village, train armies, form clans and wage epic wars. Strategy, alliances and progression all wrapped into one mobile favorite.",
     "rating": "4.4",
     "developer": "Supercell"
   },
   {
     "id": "8",
-    "title": "League of Legends: Wild Rift",
+    "title": "Wild Rift",
     "coverPhoto": "https://wallpapercave.com/wp/wp8109658.jpg",
     "category": "MOBA",
     "downloadLink": "https://wildrift.leagueoflegends.com/en-us/",
-    "description": "Wild Rift is a mobile MOBA bringing the iconic League of Legends experience to phones with fast-paced 5v5 matches.",
+    "description": "The mobile version of League of Legends: lightning-fast 5v5 matches, classic summoners’ Rift experience scaled for phones and tablets.",
     "rating": "4.5",
     "developer": "Riot Games"
   },
@@ -85,7 +85,7 @@
     "coverPhoto": "https://wallpapercave.com/wp/wp8273307.jpg",
     "category": "Sandbox",
     "downloadLink": "https://www.roblox.com/",
-    "description": "Roblox is a platform where users can create, share, and play millions of games created by the community.",
+    "description": "A platform where the community creates and shares millions of games — explore thousands of worlds, build your own or hang out with friends.",
     "rating": "4.2",
     "developer": "Roblox Corporation"
   }
